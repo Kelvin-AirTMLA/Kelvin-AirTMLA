@@ -33,7 +33,7 @@ Apps focused on AI Agentic Systems, Full-Stack AI Development and Machine Learni
 
 ---
 
-## 🌀 [Tablet](https://mytablet.app) (Beta Version)
+## 🌀 [Tablet](https://mytablet.app) (Currently down due to costs)
 **Tablet** is a web study app built to push students hard in the last stretch before exams — cut noise, force retrieval, and make the ideas stick.
 
 ## What it does:
